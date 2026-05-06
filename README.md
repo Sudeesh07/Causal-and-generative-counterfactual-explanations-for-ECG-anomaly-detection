@@ -305,3 +305,8 @@ Note: Each CF JSON entry also includes `pred_orig` (1=normal, 0=anomaly) indicat
 - Add an output "tag" flag to distinguish CF runs by hyperparameters.
 - Include per-feature intervention frequencies in summaries.
 - Extend to other datasets and domain-specific plausibility constraints.
+
+## Contributors
+- Sudeesh Muthu Murugesan
+- Rishab Naveen Venkataraman
+- Aadhya Nadig
