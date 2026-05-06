@@ -1,0 +1,20 @@
+myvenv/
+.venv/
+env/
+
+# Python cache
+*.pyc
+__pycache__/
+
+# OS-specific
+.DS_Store
+
+# Generated files & outputs
+artifacts/
+outputs/
+dataset/
+
+# Datasets
+ecg5000/
+mit-bih-arrhythmia-database-1.0.0/
+mitbih_features.csv
